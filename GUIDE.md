@@ -21,7 +21,7 @@ The button fills up as you go, so a stray tap does nothing. The Galleon is diffe
 ## Abilities
 **Ability Button** sends your key to EverQuest and counts down the cooldown on the same button.
 
-24 abilities are ready-made, with their icons, colors and log lines filled in:
+24 abilities are built in, with their icons, colors and log lines filled in:
 - **Berserker:** Rampage, Skull Bash, Tendon Slice, Tireless Sprint
 - **Beastlord:** Playing Possum
 - **Monk:** Mend, Purify Body, Feign Death
@@ -32,7 +32,7 @@ The button fills up as you go, so a stray tap does nothing. The Galleon is diffe
 - **Warrior:** Heroic Leap, War Cry, Area Taunt
 - **Several classes:** Origin, Quick Buff, Forage, Taunt, Hide, Sneak, Bind Wound, Mend Companion
 
-For anything else, pick **+ New ability…** or type a name that isn't in the list. Some ready-made ones have a **Note** about what to check or set, such as Rampage's cooldown for your rank.
+For anything else, pick **+ New ability…** or type a name that isn't in the list. Some built-in ones have a **Note** about what to check or set, such as Rampage's cooldown for your rank.
 
 **On the button**
 - **Ready:** its icon moves. A press goes to EverQuest at once.
@@ -47,7 +47,9 @@ For anything else, pick **+ New ability…** or type a name that isn't in the li
 - **Icon:** the ability's own, or your own GIF or PNG. A picture that's too large is made smaller to fit. The largest that fits is 112 × 70 pixels on a Stream Deck + and 150 × 88 on a Galleon.
 - **Advanced → Log lines:** part of a line from your log that shows it was used, and one that says how long is left. Without a "used" line, your press starts the cooldown.
 - **Advanced → Heading:** where it goes in the Ability list. Type your own, such as "Clickies".
-- **Advanced:** rename it, delete it, or save these settings as its default.
+- **Advanced:** rename it, or save these settings as its default.
+
+To delete an ability, click the **×** next to it in the Ability list. **Plugin settings… → Deleted → Bring back** puts the built-in ones you deleted back in the list, the way they came. Ones you made yourself can't be brought back, except from a [backup](#backup-and-a-new-pc).
 
 An ability is the same one everywhere you put it: one timer, one key, one set of settings. Only the colors belong to each button.
 
@@ -153,7 +155,7 @@ Without changes, dark grey means information, blue means ready, orange means tak
 ## Backup and a new PC
 **Plugin settings… → Backup → Save** writes a file to your Documents folder with your abilities, keys, groups, toggles, stat defaults and plugin settings. **Load…** reads one back, and never deletes anything.
 
-**Load… → Original settings** puts the ready-made abilities and the settings back the way they were installed. It keeps your keys, groups and the abilities you made.
+**Load… → Original settings** puts the built-in abilities and the settings back the way they were installed. It also brings back the ones you deleted. It keeps your keys, groups and the abilities you made.
 
 A backup doesn't have where your buttons sit, or what you set on a single button, such as a respawn timer's names or a custom alert's words. Those are in your Stream Deck profile. To move to another PC, bring both: this backup, and your profile from **Stream Deck's Preferences → Profiles → Export…**.
 
