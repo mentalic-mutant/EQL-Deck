@@ -1,0 +1,7 @@
+EQL Deck © 2026 Mentalic Mutant. All rights reserved.
+
+You may download and use EQL Deck for free, and share the original, unchanged files with others at no charge. You may not sell it, or share a changed version of it, without permission.
+
+It comes as is, with no warranty. You use it at your own risk.
+
+Parts made by others keep their own licenses, listed in LICENSES.txt inside the plugin.

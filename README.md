@@ -1,0 +1,56 @@
+# EQL Deck
+
+EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance and invocation toggles, live stats, timers and volume.
+
+![Buttons from EQL Deck: combat, last con, stance and invocation toggles, abilities, DPS, zone, clock and volume](docs/buttons.png)
+
+## What it does to your game
+- **It only reads your log file**, the one `/log` writes. It doesn't touch the game's memory or files, and nothing is sent over the internet.
+- **One press sends one key**, and only while EverQuest is the window in front. It never presses anything by itself.
+- **It doesn't guess.** Everything it shows about the game comes from lines the game wrote, or from times you set.
+
+## Which devices
+**Made for and tested on the Stream Deck + and the Corsair Galleon 100 SD.**
+
+Others are included as a bonus. They have buttons drawn for their own screens, but **haven't been tested on a real device**:
+- **Stream Deck + XL**: everything, dials included.
+- **Stream Deck XL, Neo, Mini, and the regular one (MK.2 too)**: everything except **Group** and **Volume**, which need a dial.
+- **Stream Deck Mobile**: gets the Stream Deck +'s buttons, made to fit your phone; no **Group** or **Volume**.
+
+Sending keys, sounds and volume need **Windows**.
+
+## Install
+1. Install Stream Deck 7.1 or later, then double-click the `EQL Deck` file.
+2. In EverQuest, type `/log on`. You only need to do this once.
+3. In the Stream Deck app, find **EQL Deck** in the list of actions on the right.
+
+## Start with a ready-made page
+There's a starter profile for the **Stream Deck +** and one for the **Galleon**. Double-click the one for your device. It comes in as a new profile called **EQL Deck Starter**, next to the ones you have.
+
+It has your combat status, your last con, a warning when you can't hit your target, a stance and an invocation toggle, and Origin. The dials have DPS, your zone, a clock and volume. The rest is empty for you to fill.
+
+Click the stance and invocation buttons to pick yours. Those two and Origin also need a key, as below.
+
+## Your first ability
+1. Drag **Ability Button** onto a key and pick an ability, or make your own.
+2. Click the **Key** box and press a key you don't use for anything else, such as Ctrl+Alt+1.
+3. In EverQuest, put the ability on a hotbar. Go to **Options → Keys → Key Bindings**, pick that hotbar's button, and press the same key.
+
+Now the Stream Deck button uses the ability and counts down its cooldown.
+
+## If something doesn't work
+- **"In EQ type: /log on"**: the plugin can't find a log yet. Type `/log on` in the game.
+- **"No EQ folder set"**: open **Plugin settings…** at the bottom of any button's settings and pick your EverQuest folder.
+- **A red X**: EverQuest wasn't the window in front, or the log didn't show that the press worked.
+- **A press does nothing in the game**: check that the key is bound in EverQuest. If EverQuest runs as administrator, Stream Deck has to as well.
+- **"Set key" or "No key set"**: the button has no key yet. It still follows the log without one.
+
+## More
+The **[Guide](GUIDE.md)** explains every button and setting.
+
+## Credits
+By Mentalic Mutant. EQL Deck is free to use. © 2026 Mentalic Mutant.
+
+**Thanks to EQBuddy** by David Edwards. The way EQL Deck reads EverQuest's log started from his EQBuddy 1.x, which he shares under the MIT License. That license, and those of the other projects EQL Deck uses, are in `LICENSES.txt` inside the plugin.
+
+This is a fan project. It isn't affiliated with or endorsed by Daybreak Game Company, Elgato or Corsair.
