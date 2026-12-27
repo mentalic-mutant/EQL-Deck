@@ -21,10 +21,10 @@ The button fills up as you go, so a stray tap does nothing. The Galleon is diffe
 ## Abilities
 **Ability Button** sends your key to EverQuest and counts down the cooldown on the same button.
 
-25 abilities are ready-made, with their icons, colors and log lines filled in:
+24 abilities are ready-made, with their icons, colors and log lines filled in:
 - **Berserker:** Rampage, Skull Bash, Tendon Slice, Tireless Sprint
 - **Beastlord:** Playing Possum
-- **Monk:** Mend, Purify Body, Feign Death (Monk)
+- **Monk:** Mend, Purify Body, Feign Death
 - **Paladin:** Lay on Hands, Hand of Piety
 - **Rogue:** Escape
 - **Shadow Knight:** Harm Touch
