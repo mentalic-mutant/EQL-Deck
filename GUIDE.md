@@ -21,16 +21,14 @@ The button fills up as you go, so a stray tap does nothing. The Galleon is diffe
 ## Abilities
 **Ability Button** sends your key to EverQuest and counts down the cooldown on the same button.
 
-24 abilities are built in, with their icons, colors and log lines filled in:
-- **Berserker:** Rampage, Skull Bash, Tendon Slice, Tireless Sprint
-- **Beastlord:** Playing Possum
-- **Monk:** Mend, Purify Body, Feign Death
-- **Paladin:** Lay on Hands, Hand of Piety
-- **Rogue:** Escape
+21 abilities are built in, with their icons, colors and log lines filled in:
+- **Berserker:** Rampage, Skull Bash, Tendon Slice
+- **Monk:** Mend
+- **Paladin:** Lay on Hands
 - **Shadow Knight:** Harm Touch
 - **Shaman:** Cannibalization
-- **Warrior:** Heroic Leap, War Cry, Area Taunt
-- **Several classes:** Origin, Quick Buff, Forage, Taunt, Hide, Sneak, Bind Wound, Mend Companion
+- **Warrior:** Heroic Leap
+- **Several classes:** Origin, Quick Buff, Begging, Bind Wound, Disarm, Fishing, Forage, Hide, Pick Lock, Pick Pocket, Sense Traps, Sneak, Taunt
 
 For anything else, pick **+ New ability…** or type a name that isn't in the list. Some built-in ones have a **Note** about what to check or set, such as Rampage's cooldown for your rank.
 
@@ -45,13 +43,28 @@ For anything else, pick **+ New ability…** or type a name that isn't in the li
 - **Cast time** and **Cooldown.**
 - **Cooldown options:** a different cooldown in Berserker stance, skills that shorten it (Reave for Harm Touch, for example), a cooldown shared with another ability, and whether dying resets it. The plugin learns your stance when it changes, so change it once after installing.
 - **Icon:** the ability's own, or your own GIF or PNG. A picture that's too large is made smaller to fit. The largest that fits is 112 × 70 pixels on a Stream Deck + and 150 × 88 on a Galleon.
-- **Advanced → Log lines:** part of a line from your log that shows it was used, and one that says how long is left. Without a "used" line, your press starts the cooldown.
+- **Advanced → Log lines:** part of a line from your log that shows it was used, and one that says how long is left. Without a "used" line, your press starts the cooldown. See [Give your abilities a log line](#give-your-abilities-a-log-line).
 - **Advanced → Heading:** where it goes in the Ability list. Type your own, such as "Clickies".
 - **Advanced:** rename it, or save these settings as its default.
 
-To delete an ability, click the **×** next to it in the Ability list. **Plugin settings… → Deleted → Bring back** puts the built-in ones you deleted back in the list, the way they came. Ones you made yourself can't be brought back, except from a [backup](#backup-and-a-new-pc).
+To delete an ability, click the **×** next to it in the Ability list. It goes to the trash, in **Plugin settings… → Trash**. Restoring one brings back its key and settings, the buttons it was on and its place in your groups. Deleting from the trash is for good, except for built-in ones: **Restore deleted built-in abilities** puts those back in the list, the way they came.
 
 An ability is the same one everywhere you put it: one timer, one key, one set of settings. Only the colors belong to each button.
+
+### Give your abilities a log line
+This only matters for abilities with a cooldown. Without one, the button just sends the key.
+
+**A cooldown works best when the game prints something as you use the ability.** With that line, the cooldown starts however you use it, from the button or the keyboard, and only if you really did. Without one, the plugin has to trust the button: it misses the keyboard, and it counts even if you were stunned.
+
+To find the line:
+
+1. Type `/log on` in EverQuest and use the ability.
+2. Look at what it printed, in your chat window or at the end of your log file.
+3. Put the part that's always the same in **Advanced → Log lines → Used**. Leave out ranks and names that change: `You begin casting Rampage`, not `You begin casting Rampage II.`
+
+If it can also say something else, such as when it fails, add that line too.
+
+**Why isn't Feign Death built in?** Built-in abilities all have a cooldown, and all print something when you use them. A monk's Feign Death prints something only when it fails, or when it's too soon. When it works, the log says nothing, so the plugin can't tell. You can still make a button for it. It counts from the press, and shows an X when the log says it failed. For Shadow Knights and Necromancers it's a spell, and the plugin doesn't do spells.
 
 Cooldowns with a "used" log line are worked out again from the log when Stream Deck restarts. Ones that start from your press are not.
 
@@ -105,7 +118,7 @@ A number that's too long for a key is written shorter, such as 482.1k for 482,13
 
 After a change, the button goes dark and lights up again over 6 seconds. That's how long EverQuest makes you wait. If the log was out of date, a press may drop you to Balanced; the next one goes where you wanted.
 
-**On/Off** is for one ability that's on or off, like the bard's **Symphonic Aura**. It shows **?** until it knows. If it's ever wrong, reset it to flip what it shows.
+**On/Off** is for one ability that's on or off, like the bard's **Symphonic Aura**. It shows **Need log** until the log has said which: use it once. **Point Blank Fire** looks like a stance toggle, as it switches you between that and melee. It starts at Melee. If it's ever wrong, reset it to flip what it shows.
 
 ## Groups
 **Group** puts several abilities, stats, toggles and timers on one dial (Stream Deck +, + XL and Galleon only). Turn to flip through them and press to use the one showing. Resetting works as on any [dial](#basics). When a timer is up or an alarm rings, the dial turns to it.
@@ -155,7 +168,7 @@ Without changes, dark grey means information, blue means ready, orange means tak
 ## Backup and a new PC
 **Plugin settings… → Backup → Save** writes a file to your Documents folder with your abilities, keys, groups, toggles, stat defaults and plugin settings. **Load…** reads one back, and never deletes anything.
 
-**Load… → Original settings** puts the built-in abilities and the settings back the way they were installed. It also brings back the ones you deleted. It keeps your keys, groups and the abilities you made.
+**Load… → Original settings** puts the built-in abilities and the settings back the way they were installed. It also puts deleted built-in ones back in the list. It keeps your keys, groups and the abilities you made.
 
 A backup doesn't have where your buttons sit, or what you set on a single button, such as a respawn timer's names or a custom alert's words. Those are in your Stream Deck profile. To move to another PC, bring both: this backup, and your profile from **Stream Deck's Preferences → Profiles → Export…**.
 
