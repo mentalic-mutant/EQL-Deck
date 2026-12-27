@@ -1,6 +1,6 @@
 # EQL Deck
 
-EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance and invocation toggles, live stats, timers and volume.
+EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance and invocation toggles, live stats, timers and volume. Note: Stream Deck, not Steam Deck: this is for Elgato's button panel, not Valve's handheld.
 
 ![Buttons from EQL Deck: combat, last con, stance and invocation toggles, abilities, DPS, zone, clock and volume](buttons.png)
 
