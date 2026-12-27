@@ -2,7 +2,7 @@
 
 EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance and invocation toggles, live stats, timers and volume.
 
-![Buttons from EQL Deck: combat, last con, stance and invocation toggles, abilities, DPS, zone, clock and volume](buttons.png)
+![Buttons from EQL Deck: combat, last con, stance and invocation toggles, abilities, DPS, zone, clock and volume](/buttons.png)
 
 ## What it does to your game
 - **It only reads your log file**, the one `/log` writes. It doesn't touch the game's memory or files, and nothing is sent over the internet.
