@@ -33,6 +33,8 @@ It has your combat status, your last con, a warning when you can't hit your targ
 
 Click the stance and invocation buttons to pick yours. Those two and Origin also need a key, as below.
 
+There are also [matching icons](https://github.com/mentalic-mutant/EQL-Deck/raw/main/EQL%20Deck%20menu%20icons.zip) for Stream Deck's own buttons, such as next page and folders.
+
 ## Your first ability
 1. Drag **Ability Button** onto a key and pick an ability, or make your own.
 2. Click the **Key** box and press a key you don't use for anything else, such as Ctrl+Alt+1.
