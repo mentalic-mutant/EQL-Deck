@@ -30,7 +30,7 @@ The button fills up as you go, so a stray tap does nothing. The Galleon is diffe
 - **Shadow Knight:** Harm Touch
 - **Shaman:** Cannibalization
 - **Warrior:** Heroic Leap, War Cry, Area Taunt
-- **Several classes:** Origin, Quick Buff, Forage, Taunt, Hide, Sneak, Bind Wound, Mend Companion, Feign Death
+- **Several classes:** Origin, Quick Buff, Forage, Taunt, Hide, Sneak, Bind Wound, Mend Companion
 
 For anything else, pick **+ New ability…** or type a name that isn't in the list. Some ready-made ones have a **Note** about what to check or set, such as Rampage's cooldown for your rank.
 
@@ -95,7 +95,7 @@ A number that's too long for a key is written shorter, such as 482.1k for 482,13
 **Settings:** what it's measured over, its label, the line under the number, a graph of the last 60 seconds, a glow when something happens, and the numbers that turn it to its Warning or Alert colors. **What counts** in the stats (group kills, pet damage, merchant sales, runes) is shared by every button.
 
 ## Toggles
-**Toggle** switches between two stances or two invocations. The top half is the one you're in, and the bottom half is what a press switches to.
+**Toggle** switches between two stances or two invocations. The top half is the one you're in, and the bottom half is what a press switches to. **Need log** means the log hasn't shown which one you're in: change it once. If it stays, check that logging is on (`/log on`) and that both keys match the ones in the game.
 
 1. Set **Type** to Stance or Invocation, and pick a **Default**. Nothing is picked at first, because no stance or invocation is one every class has.
 2. Leave **Secondary** at *None* and one key does both: pressing the stance you're in puts you back in Balanced, and an invocation in Recovery. Or pick a second one with its own key.

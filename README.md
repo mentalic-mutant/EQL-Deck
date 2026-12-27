@@ -1,10 +1,10 @@
 # EQL Deck
 
-EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance and invocation toggles, live stats, timers and volume. 
+EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance and invocation toggles, live stats, timers and volume.
 
 **Note: Stream Deck, not Steam Deck: this is for Elgato's button panel, not Valve's handheld.**
 
-![Buttons from EQL Deck: combat, last con, stance and invocation toggles, abilities, DPS, zone, clock and volume](buttons.webp)
+![EQL Deck in a fight: combat, last con, stance and invocation toggles, motes and XP per hour, abilities on cooldown, DPS, crit rate, a respawn timer and volume](buttons.webp)
 
 ## What it does to your game
 - **It only reads your log file**, the one `/log` writes. It doesn't touch the game's memory or files, and nothing is sent over the internet.
@@ -22,12 +22,12 @@ Others are included as a bonus. They have buttons drawn for their own screens, b
 Sending keys, sounds and volume need **Windows**.
 
 ## Install
-1. Install Stream Deck 7.1 or later, then double-click the `EQL Deck` file.
+1. Install Stream Deck 7.1 or later. Then download the `.streamDeckPlugin` file from [the latest release](../../releases/latest) and double-click it.
 2. In EverQuest, type `/log on`. You only need to do this once.
 3. In the Stream Deck app, find **EQL Deck** in the list of actions on the right.
 
 ## Start with a ready-made page
-There's a starter profile for the **Stream Deck +** and one for the **Galleon**. Double-click the one for your device. It comes in as a new profile called **EQL Deck Starter**, next to the ones you have.
+There's a starter profile for the **Stream Deck +** and one for the **Galleon**. Download the one for your device from [the latest release](../../releases/latest) and double-click it. It comes in as a new profile called **EQL Deck Starter**, next to the ones you have.
 
 It has your combat status, your last con, a warning when you can't hit your target, a stance and an invocation toggle, and Origin. The dials have DPS, your zone, a clock and volume. The rest is empty for you to fill.
 
