@@ -3,7 +3,7 @@
 [Basics](#basics) · [Abilities](#abilities) · [Log lines](#give-your-abilities-a-log-line) · [Stats](#stats) · [Toggles](#toggles) · [Groups](#groups) · [Time](#time) · [Volume](#volume) · [Sounds](#sounds) · [Backup](#backup-and-a-new-pc) · [Limits](#what-the-log-cant-tell)
 
 ## Basics
-Drag an action onto a key or dial, then click it to change its settings. **Group** and **Volume** need a dial.
+Drag an action onto a key or dial, then click it to change its settings. **Volume** needs a dial.
 
 **To reset** a cooldown, timer or session:
 | Where | How |
@@ -12,7 +12,7 @@ Drag an action onto a key or dial, then click it to change its settings. **Group
 | A Stream Deck + or + XL dial | Push and hold it for 2 seconds |
 | A Galleon dial | Hold **Ctrl** and turn it about a quarter turn |
 
-**Plugin settings…**, at the bottom of every button's settings, has the EverQuest folder, backups, the trash, what counts in the stats, and sound.
+**Plugin settings…**, at the bottom of every button's settings, has the EverQuest folder, whose log to read, how stats count, sound, auto rotation, backups and the trash.
 
 ## Abilities
 **Ability Button** sends your key to EverQuest and counts down the cooldown. These are built in:
@@ -57,6 +57,8 @@ Change the 1 to the ability's place in your Abilities window, and put `EQLDeckNa
 ## Stats
 **Stat** shows one thing from your log: damage, healing, crits, kills, loot, motes, platinum, XP, your zone, your last con and more. Type in the list to search.
 
+**Show XP from each kill**, on XP/hr and XP gained, puts what you just got on the button for a moment.
+
 **Pressing** switches between the last 12 seconds, this fight and the session, or for per-hour stats the session, the last hour and the last 15 minutes. On these it sends a key instead, which you can change: **Zone** (M), **Last con** (C), **Combat status** (Q), **AFK** and **Charm** (none until you set one).
 
 - **Can't hit** turns orange when you're too far away or can't see your target.
@@ -77,13 +79,17 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 **On/Off** is for one ability, such as **Symphonic Aura** or **Point Blank Fire**. Point Blank Fire starts at Melee. If it's ever wrong, reset it.
 
 ## Groups
-**Group** puts several abilities, stats, toggles and timers on one dial. Turn to flip through them, press to use the one showing.
+**Group** puts several abilities, stats, toggles and timers on one dial or key. On a dial, turn to flip through them, press to use the one showing.
 
-**Cycle every** goes through its stats and clocks by itself. Abilities, toggles and timers don't come by, so a push never uses the wrong one.
+**Auto rotate every** makes a dial go through them by itself. A key always does.
+- Each one can show for its own number of seconds, in the list.
+- **Press** to pause. That first press never uses anything, so a late one can't use the wrong ability. Turning a dial pauses too.
+- **While it's paused**, a press uses the one showing. The frame shows how much of the pause is left.
+- **Shift + push** turns it on or off on a dial. **Plugin settings…** has that key, and how long a pause is.
 
 ## Time
 - **Basic timer:** `20` is minutes, and `1:30` works too. Press to start or pause. The color drains as time runs out.
-- **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log.
+- **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log. On a dial, a pair of eyes looks around while the mob is up.
 - **Stopwatch:** press to start or pause.
 - **Clock:** with up to 12 alarms. Press to stop one that's ringing.
 

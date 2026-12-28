@@ -14,10 +14,10 @@ EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance an
 ## Which devices
 **Made for and tested on the Stream Deck + and the Corsair Galleon 100 SD.**
 
-Others have buttons drawn for their own screens, but **haven't been tested on a real device**:
+Others are included as a bonus. They have buttons drawn for their own screens, but **haven't been tested on a real device**:
 - **Stream Deck + XL**: everything, dials included.
-- **Stream Deck XL, Neo, Mini, and the regular one (MK.2 too)**: everything except **Group** and **Volume**, which need a dial.
-- **Stream Deck Mobile**: gets the Stream Deck +'s buttons, made to fit your phone; no **Group** or **Volume**.
+- **Stream Deck XL, Neo, Mini, and the regular one (MK.2 too)**: everything except **Volume**, which needs a dial. In a **Group** on a key, everything takes turns.
+- **Stream Deck Mobile**: gets the Stream Deck +'s buttons, made to fit your phone; no **Volume**.
 
 Sending keys, sounds and volume need **Windows**.
 
@@ -48,7 +48,7 @@ Now the Stream Deck button uses the ability and counts down its cooldown.
 - **"In EQ type: /log on"**: the plugin can't find a log yet. Type `/log on` in the game.
 - **"No EQ folder set"**: open **Plugin settings…** at the bottom of any button's settings and pick your EverQuest folder.
 - **A red X**: EverQuest wasn't the window in front, or the log didn't show that the press worked.
-- **A press does nothing in the game**: check that the key is bound in EverQuest. If EQ runs as administrator, Stream Deck has to as well.
+- **A press does nothing in the game**: check that the key is bound in EverQuest. If EverQuest runs as administrator, Stream Deck has to as well.
 - **"Set key" or "No key set"**: the button has no key yet. It still follows the log without one.
 
 ## More
