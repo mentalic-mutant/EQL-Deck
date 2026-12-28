@@ -48,7 +48,7 @@ Now the Stream Deck button uses the ability and counts down its cooldown.
 - **"In EQ type: /log on"**: the plugin can't find a log yet. Type `/log on` in the game.
 - **"No EQ folder set"**: open **Plugin settings…** at the bottom of any button's settings and pick your EverQuest folder.
 - **A red X**: EverQuest wasn't the window in front, or the log didn't show that the press worked.
-- **A press does nothing in the game**: check that the key is bound in EverQuest. If EverQuest runs as administrator, Stream Deck has to as well.
+- **A press does nothing in the game**: check that the key is bound in EverQuest. If EQ runs as administrator, Stream Deck has to as well.
 - **"Set key" or "No key set"**: the button has no key yet. It still follows the log without one.
 
 ## More
