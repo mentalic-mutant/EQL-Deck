@@ -29,11 +29,12 @@ Drag an action onto a key or dial, then click it to change its settings. **Group
 - **Shaman:** Cannibalization
 - **Warrior:** Area Taunt, Heroic Leap, War Cry
 
-For anything else, pick **+ New ability…**. If an ability has a **Note**, read it: it says what to set for your rank.
+For anything else, pick **+ New ability…**. If an ability has a **Note**, read it: it says what to set for your rank. **+ Add note** adds one of your own.
 
 - **Green check:** it went off. **Red X:** it failed, or EverQuest wasn't in front.
-- An ability is the same everywhere you put it. Only the colors belong to each button.
+- An ability is the same everywhere you put it. Only the colors belong to each button. The arrow next to them brings back the ones it came with.
 - **Cooldown options** can shorten the cooldown when you use other skills, or share it with another ability.
+- **Sound** plays when the cooldown is over.
 - **Your own icon** can be a GIF or PNG.
 - **To delete one,** click the **×** next to it in the list. Get it back in **Plugin settings… → Trash**.
 
@@ -81,7 +82,7 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 **Cycle every** goes through its stats and clocks by itself. Abilities, toggles and timers don't come by, so a push never uses the wrong one.
 
 ## Time
-- **Basic timer:** `20` is minutes, and `1:30` works too. Press to start or pause.
+- **Basic timer:** `20` is minutes, and `1:30` works too. Press to start or pause. The color drains as time runs out.
 - **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log.
 - **Stopwatch:** press to start or pause.
 - **Clock:** with up to 12 alarms. Press to stop one that's ringing.
@@ -90,7 +91,7 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 **Turn** to change it, **press** to mute. To switch to the next app or device, push the dial in and turn it, or on a Galleon, hold Ctrl and turn it.
 
 ## Sounds
-Sounds are off until you pick one. Timers, alarms, charm breaks, dangers, attacks while AFK and custom alerts can have one, from the plugin or a WAV, MP3 or MIDI file of your own.
+Sounds are off until you pick one. Abilities that are ready, timers, alarms, charm breaks, dangers, attacks while AFK and custom alerts can have one, from the plugin or a WAV, MP3 or MIDI file of your own.
 
 **If you can see the button, you can hear it.** To hear it on every page, right-click it in the Stream Deck app and turn on **Pin Action**.
 
