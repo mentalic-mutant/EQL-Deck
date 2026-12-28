@@ -14,7 +14,7 @@ EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance an
 ## Which devices
 **Made for and tested on the Stream Deck + and the Corsair Galleon 100 SD.**
 
-Others are included as a bonus. They have buttons drawn for their own screens, but **haven't been tested on a real device**:
+Others have buttons drawn for their own screens, but **haven't been tested on a real device**:
 - **Stream Deck + XL**: everything, dials included.
 - **Stream Deck XL, Neo, Mini, and the regular one (MK.2 too)**: everything except **Group** and **Volume**, which need a dial.
 - **Stream Deck Mobile**: gets the Stream Deck +'s buttons, made to fit your phone; no **Group** or **Volume**.
