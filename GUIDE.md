@@ -32,7 +32,7 @@ Drag an action onto a key or dial, then click it to change its settings. **Group
 For anything else, pick **+ New ability…**. If an ability has a **Note**, read it: it says what to set for your rank. **+ Add note** adds one of your own.
 
 - **Green check:** it went off. **Red X:** it failed, or EverQuest wasn't in front.
-- An ability is the same everywhere you put it. Only the colors belong to each button. The arrow next to them brings back the ones it came with.
+- An ability is the same everywhere you put it. Only the colors belong to each button.
 - **Cooldown options** can shorten the cooldown when you use other skills, or share it with another ability.
 - **Sound** plays when the cooldown is over.
 - **Your own icon** can be a GIF or PNG.
