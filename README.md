@@ -42,6 +42,8 @@ There are also [matching icons](https://github.com/mentalic-mutant/EQL-Deck/raw/
 
 Now the Stream Deck button uses the ability and counts down its cooldown.
 
+**Making your own?** Its cooldown is only reliable if the game prints a line in your log every time you use it. The built-in ones have theirs filled in. For your own, see [Give your abilities a log line](GUIDE.md#give-your-abilities-a-log-line).
+
 ## If something doesn't work
 - **"In EQ type: /log on"**: the plugin can't find a log yet. Type `/log on` in the game.
 - **"No EQ folder set"**: open **Plugin settings…** at the bottom of any button's settings and pick your EverQuest folder.
@@ -50,7 +52,7 @@ Now the Stream Deck button uses the ability and counts down its cooldown.
 - **"Set key" or "No key set"**: the button has no key yet. It still follows the log without one.
 
 ## More
-The **[Guide](GUIDE.md)** explains every button and setting.
+The **[Guide](GUIDE.md)** covers the rest: log lines for your own abilities, resetting, sounds, backups and more.
 
 ## Credits
 By Mentalic Mutant. EQL Deck is free to use. © 2026 Mentalic Mutant.

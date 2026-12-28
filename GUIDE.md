@@ -16,13 +16,18 @@ Drag an action onto a key or dial, then click it to change its settings. **Group
 
 ## Abilities
 **Ability Button** sends your key to EverQuest and counts down the cooldown. These are built in:
-- **Berserker:** Rampage, Skull Bash, Tendon Slice
-- **Monk:** Mend
-- **Paladin:** Lay on Hands
+- **All Classes:** Begging, Bind Wound, Fishing, Origin, Quick Buff
+- **Multiple Classes:** Disarm, Forage, Hide, Mend Companion, Pick Lock, Sense Traps, Sneak, Taunt
+- **Beastlord:** Frenzy of Spirit, Playing Possum
+- **Berserker:** Rampage, Skull Bash, Tendon Slice, Tireless Sprint
+- **Cleric:** Bestow DA (Bestow Divine Aura), Purify Soul
+- **Magician:** Companion Fury (Companion's Fury)
+- **Monk:** Mend, Purify Body
+- **Paladin:** Divine Stun, Lay on Hands
+- **Rogue:** Escape, Pick Pocket
 - **Shadow Knight:** Harm Touch
 - **Shaman:** Cannibalization
-- **Warrior:** Heroic Leap
-- **Several classes:** Begging, Bind Wound, Disarm, Fishing, Forage, Hide, Origin, Pick Lock, Pick Pocket, Quick Buff, Sense Traps, Sneak, Taunt
+- **Warrior:** Area Taunt, Heroic Leap, War Cry
 
 For anything else, pick **+ New ability…**. If an ability has a **Note**, read it: it says what to set for your rank.
 
@@ -41,9 +46,12 @@ An ability with no cooldown doesn't need one.
 2. See what it printed in your chat window.
 3. Put the part that's always the same in **Advanced → Log lines → Used**, such as `You begin casting Rampage`. If it says something else when it fails, add that too.
 
-**If it prints nothing,** always use it from the button, as its press starts the cooldown.
-
-**Why isn't Feign Death built in?** A monk's prints nothing when it works. You can still make your own: call it **Feign Death**, set its cooldown, and use it from the button. An X shows when it fails. For Shadow Knights and Necromancers it's a spell, and the plugin doesn't do spells.
+**If it prints nothing,** a macro is the next best thing. It only shows that you pressed it, not that it worked. A tell to nobody makes the game answer with a line that only you see:
+```
+/doability 1
+/tell EQLDeckName x
+```
+Change the 1 to the ability's place in your Abilities window, and put `EQLDeckName is not online` in **Used**. Then give the macro the key your button sends. Use a different name for each ability, letters only.
 
 ## Stats
 **Stat** shows one thing from your log: damage, healing, crits, kills, loot, motes, platinum, XP, your zone, your last con and more. Type in the list to search.
@@ -51,10 +59,11 @@ An ability with no cooldown doesn't need one.
 **Pressing** switches between the last 12 seconds, this fight and the session, or for per-hour stats the session, the last hour and the last 15 minutes. On these it sends a key instead, which you can change: **Zone** (M), **Last con** (C), **Combat status** (Q), **AFK** and **Charm** (none until you set one).
 
 - **Can't hit** turns orange when you're too far away or can't see your target.
+- **Danger** warns you when a mob you're fighting enrages, you're drowning, levitation or invisibility is about to end, or you're out of food or drink.
 - **Charm** shows who you hold and for how long, and turns red when it breaks.
 - **Custom alert** watches the log for words you choose.
 
-A **session** ends after 60 minutes of silence in the log, when you reset the **Session** stat, or when you switch characters. Time spent AFK isn't counted.
+A **session** ends after 60 minutes of silence in the log, when you reset the **Session** stat, or when you switch characters. Time spent AFK or logged out isn't counted.
 
 ## Toggles
 **Toggle** switches between two stances or two invocations. The top half is the one you're in, the bottom half is what a press switches to.
@@ -81,7 +90,7 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 **Turn** to change it, **press** to mute. To switch to the next app or device, push the dial in and turn it, or on a Galleon, hold Ctrl and turn it.
 
 ## Sounds
-Sounds are off until you pick one. Timers, alarms, charm breaks, attacks while AFK and custom alerts can have one, from the plugin or a WAV, MP3 or MIDI file of your own.
+Sounds are off until you pick one. Timers, alarms, charm breaks, dangers, attacks while AFK and custom alerts can have one, from the plugin or a WAV, MP3 or MIDI file of your own.
 
 **If you can see the button, you can hear it.** To hear it on every page, right-click it in the Stream Deck app and turn on **Pin Action**.
 
