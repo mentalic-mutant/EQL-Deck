@@ -82,7 +82,7 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 **Group** puts several abilities, stats, toggles and timers on one dial or key. On a dial, turn to flip through them, press to use the one showing.
 
 **Auto rotate every** makes a dial go through them by itself. A key always does.
-- Each one can show for its own number of seconds, in the list.
+- Each one can show for its own number of seconds, in the list. Leave it empty to skip that one. On a dial you can still turn to it.
 - **Press** to pause. That first press never uses anything, so a late one can't use the wrong ability. Turning a dial pauses too.
 - **While it's paused**, a press uses the one showing. The frame shows how much of the pause is left.
 - **Shift + push** turns it on or off on a dial. **Plugin settings…** has that key, and how long a pause is.
