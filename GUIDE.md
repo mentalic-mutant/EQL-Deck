@@ -61,6 +61,7 @@ Change the 1 to the ability's place in your Abilities window, and put `EQLDeckNa
 
 **Pressing** switches between the last 12 seconds, this fight and the session, or for per-hour stats the session, the last hour and the last 15 minutes. On these it sends a key instead, which you can change: **Zone** (M), **Last con** (C), **Combat status** (Q), **AFK** and **Charm** (none until you set one).
 
+- **Zone** shows how long you've been there and its difficulty: D0 to D4, open world or private instance. In a raid it also says raid S (solo) or raid G (group).
 - **Can't hit** turns orange when you're too far away or can't see your target.
 - **Danger** warns you when a mob you're fighting enrages, you're drowning, levitation or invisibility is about to end, or you're out of food or drink.
 - **Charm** shows who you hold and for how long, and turns red when it breaks.
