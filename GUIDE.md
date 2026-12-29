@@ -63,7 +63,7 @@ Change the 1 to the ability's place in your Abilities window, and put `EQLDeckNa
 
 - **Zone** shows how long you've been there and its difficulty: D0 to D4, open world or private instance. In a raid it also says raid S (solo) or raid G (group).
 - **Can't hit** turns orange when you're too far away or can't see your target.
-- **Danger** warns you when a mob you're fighting enrages, you're drowning, levitation or invisibility is about to end, or you're out of food or drink.
+- **Danger** warns you when a mob you're fighting enrages, you're drowning, levitation or invisibility is about to end, or you're low on or out of food or drink. The top says what's wrong, the bottom what to do. **No alert** only means none of these: it doesn't watch your health.
 - **Charm** shows who you hold and for how long, and turns red when it breaks.
 - **Custom alert** watches the log for words you choose.
 
@@ -82,15 +82,15 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 ## Groups
 **Group** puts several abilities, stats, toggles and timers on one dial or key. On a dial, turn to flip through them, press to use the one showing.
 
-**Auto rotate every** makes a dial go through them by itself. A key always does.
+**Auto rotate every** makes a dial go through them by itself. A key always does. While it does, there's a border around it.
 - Each one can show for its own number of seconds, in the list. Leave it empty to skip that one. On a dial you can still turn to it.
 - **Press** to pause. That first press never uses anything, so a late one can't use the wrong ability. Turning a dial pauses too.
-- **While it's paused**, a press uses the one showing. The frame shows how much of the pause is left.
+- **While it's paused**, a press uses the one showing. The border fills in again, and when it's solid the group goes on.
 - **Shift + push** turns it on or off on a dial. **Plugin settings…** has that key, and how long a pause is.
 
 ## Time
 - **Basic timer:** `20` is minutes, and `1:30` works too. Press to start or pause. The color drains as time runs out.
-- **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log. On a dial, a pair of eyes looks around while the mob is up.
+- **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log. While the mob is up, a pair of eyes looks around now and then. **Learning** or **Ignoring PH** shows in place of the name for a moment, every 15 seconds.
 - **Stopwatch:** press to start or pause.
 - **Clock:** with up to 12 alarms. Press to stop one that's ringing.
 
