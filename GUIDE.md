@@ -15,57 +15,30 @@ Drag an action onto a key or dial, then click it to change its settings. **Volum
 **Plugin settings…**, at the bottom of every button's settings, has the EverQuest folder, whose log to read, how stats count, sound, auto rotation, backups and the trash.
 
 ## Abilities
-**Ability Button** sends your key to EverQuest and counts down the cooldown. These are built in:
-- **All Classes:** Begging, Bind Wound, Fishing, Origin, Quick Buff
-- **Multiple Classes:** Disarm, Forage, Hide, Mend Companion, Pick Lock, Sense Traps, Sneak, Taunt
-- **Beastlord:** Frenzy of Spirit, Playing Possum
-- **Berserker:** Rampage, Skull Bash, Tendon Slice, Tireless Sprint
-- **Cleric:** Bestow DA (Bestow Divine Aura), Purify Soul
-- **Magician:** Companion Fury (Companion's Fury)
-- **Monk:** Mend, Purify Body
-- **Paladin:** Divine Stun, Lay on Hands
-- **Rogue:** Escape, Pick Pocket
-- **Shadow Knight:** Harm Touch
-- **Shaman:** Cannibalization
-- **Warrior:** Area Taunt, Heroic Leap, War Cry
+**Ability Button** sends your key to EverQuest and counts down the cooldown. Many are built in.
 
 For anything else, pick **+ New ability…**. If an ability has a **Note**, read it: it says what to set for your rank. **+ Add note** adds one of your own.
 
-- **Green check:** it went off. **Red X:** it failed, or EverQuest wasn't in front.
 - An ability is the same everywhere you put it. Only the colors belong to each button.
 - **Cooldown options** can shorten the cooldown when you use other skills, or share it with another ability.
 - **Sound** plays when the cooldown is over.
 - **Your own icon** can be a GIF or PNG.
-- **To delete one,** click the **×** next to it in the list. Get it back in **Plugin settings… → Trash**.
+- **To delete an ability,** click the **×** next to it in the list. Get it back in **Plugin settings… → Trash**.
 
 ### Give your abilities a log line
 **Important: for a cooldown you can trust, pick abilities that the game prints a line for every time you use them.** The plugin only knows what your log says. Without a line, the cooldown will likely be wrong at times: it misses uses from the keyboard, it starts even if you were stunned, and it's lost when Stream Deck restarts.
 
-An ability with no cooldown doesn't need one.
+1. Use the ability in EverQuest and see what your chat window prints.
+2. Put the part that's always the same in **Advanced → Log lines → Used**, such as `You begin casting Rampage`.
 
-1. Type `/log on` in EverQuest and use the ability.
-2. See what it printed in your chat window.
-3. Put the part that's always the same in **Advanced → Log lines → Used**, such as `You begin casting Rampage`. If it says something else when it fails, add that too.
-
-**If it prints nothing,** a macro is the next best thing. It only shows that you pressed it, not that it worked. A tell to nobody makes the game answer with a line that only you see:
-```
-/doability 1
-/tell EQLDeckName x
-```
-Change the 1 to the ability's place in your Abilities window, and put `EQLDeckName is not online` in **Used**. Then give the macro the key your button sends. Use a different name for each ability, letters only.
+The Monk's Feign Death isn't built in, because the game prints nothing when it works.
 
 ## Stats
 **Stat** shows one thing from your log: damage, healing, crits, kills, loot, motes, platinum, XP, your zone, your last con and more. Type in the list to search.
 
-**Show XP from each kill**, on XP/hr and XP gained, puts what you just got on the button for a moment.
+**Pressing** can switch what the plugin displays for some stats or send a key to the game.
 
-**Pressing** switches between the last 12 seconds, this fight and the session, or for per-hour stats the session, the last hour and the last 15 minutes. On these it sends a key instead, which you can change: **Zone** (M), **Last con** (C), **Combat status** (Q), **AFK** and **Charm** (none until you set one).
-
-- **Zone** shows how long you've been there and its difficulty: D0 to D4, open world or private instance. In a raid it also says raid S (solo) or raid G (group).
-- **Can't hit** turns orange when you're too far away or can't see your target.
-- **Danger** warns you when a mob you're fighting enrages, you're drowning, levitation or invisibility is about to end, or you're low on or out of food or drink. The top says what's wrong, the bottom what to do. **No alert** only means none of these: it doesn't watch your health.
-- **Charm** shows who you hold and for how long, and turns red when it breaks.
-- **Custom alert** watches the log for words you choose.
+**Danger** doesn't watch your health.
 
 A **session** ends after 60 minutes of silence in the log, when you reset the **Session** stat, or when you switch characters. Time spent AFK or logged out isn't counted.
 
@@ -83,14 +56,14 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 **Group** puts several abilities, stats, toggles and timers on one dial or key. On a dial, turn to flip through them, press to use the one showing.
 
 **Auto rotate every** makes a dial go through them by itself. A key always does. While it does, there's a border around it.
-- Each one can show for its own number of seconds, in the list. Leave it empty to skip that one. On a dial you can still turn to it.
+- Each one can show for its own number of seconds, in the list. Leave it empty to skip that one.
 - **Press** to pause. That first press never uses anything, so a late one can't use the wrong ability. Turning a dial pauses too.
 - **While it's paused**, a press uses the one showing. The border fills in again, and when it's solid the group goes on.
 - **Shift + push** turns it on or off on a dial. **Plugin settings…** has that key, and how long a pause is.
 
 ## Time
 - **Basic timer:** `20` is minutes, and `1:30` works too. Press to start or pause. The color drains as time runs out.
-- **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log. While the mob is up, a pair of eyes looks around now and then. **Learning** or **Ignoring PH** shows in place of the name for a moment, every 15 seconds.
+- **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log. **Press** to ignore its placeholders, and again to count them. **Learning** or **Ignoring PH** shows in place of the name now and then.
 - **Stopwatch:** press to start or pause.
 - **Clock:** with up to 12 alarms. Press to stop one that's ringing.
 
@@ -109,6 +82,5 @@ For a new PC, also export your profile in **Stream Deck's Preferences → Profil
 
 ## What the log can't tell
 - **Spawn points:** two mobs with the same name both restart a respawn timer.
-- **Regeneration** has no amount, so it isn't counted as healing.
 - **A charmed pet** with a common name can't be told from other mobs of that name, so Pet DPS may be too high.
 - **Experience:** sometimes EverQuest gives no percent. Then XP stats show **no % in the log**.

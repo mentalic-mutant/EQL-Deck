@@ -14,10 +14,9 @@ EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance an
 ## Which devices
 **Made for and tested on the Stream Deck + and the Corsair Galleon 100 SD.**
 
-Others are included as a bonus. They have buttons drawn for their own screens, but **haven't been tested on a real device**:
+Others are included as a bonus, but **haven't been tested on a real device**:
 - **Stream Deck + XL**: everything, dials included.
-- **Stream Deck XL, Neo, Mini, and the regular one (MK.2 too)**: everything except **Volume**, which needs a dial. In a **Group** on a key, everything takes turns.
-- **Stream Deck Mobile**: gets the Stream Deck +'s buttons, made to fit your phone; no **Volume**.
+- **Stream Deck XL, Neo, Mini, regular and Mobile**: everything except **Volume**, which needs a dial.
 
 Sending keys, sounds and volume need **Windows**.
 
@@ -27,9 +26,7 @@ Sending keys, sounds and volume need **Windows**.
 3. In the Stream Deck app, find **EQL Deck** in the list of actions on the right.
 
 ## Start with a ready-made page
-There's a starter profile for the **Stream Deck +** and one for the **Galleon**. Download the one for your device from [the latest release](../../releases/latest) and double-click it. It comes in as a new profile called **EQL Deck Starter**, next to the ones you have.
-
-It has your combat status, your last con, a warning when you can't hit your target, a stance and an invocation toggle, and Origin. The dials have DPS, your zone, a clock and volume. The rest is empty for you to fill.
+There's a starter profile for the **Stream Deck +** and one for the **Galleon**. Download the one for your device from [the latest release](../../releases/latest) and double-click it. It's added next to the profiles you have.
 
 Click the stance and invocation buttons to pick yours. Those two and Origin also need a key, as below.
 
@@ -42,7 +39,7 @@ There are also [matching icons](https://github.com/mentalic-mutant/EQL-Deck/raw/
 
 Now the Stream Deck button uses the ability and counts down its cooldown.
 
-**Making your own?** Its cooldown is only reliable if the game prints a line in your log every time you use it. The built-in ones have theirs filled in. For your own, see [Give your abilities a log line](GUIDE.md#give-your-abilities-a-log-line).
+**Making your own?** First read [Give your abilities a log line](GUIDE.md#give-your-abilities-a-log-line), or its cooldown may be wrong.
 
 ## If something doesn't work
 - **"In EQ type: /log on"**: the plugin can't find a log yet. Type `/log on` in the game.
@@ -52,7 +49,7 @@ Now the Stream Deck button uses the ability and counts down its cooldown.
 - **"Set key" or "No key set"**: the button has no key yet. It still follows the log without one.
 
 ## More
-The **[Guide](GUIDE.md)** covers the rest: log lines for your own abilities, resetting, sounds, backups and more.
+The **[Guide](GUIDE.md)** covers the rest.
 
 ## Credits
 By Mentalic Mutant. EQL Deck is free to use. © 2026 Mentalic Mutant.
