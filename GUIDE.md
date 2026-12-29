@@ -38,8 +38,6 @@ The Monk's Feign Death isn't built in, because the game prints nothing when it w
 
 **Pressing** can switch what the plugin displays for some stats or send a key to the game.
 
-**Danger** doesn't watch your health.
-
 A **session** ends after 60 minutes of silence in the log, when you reset the **Session** stat, or when you switch characters. Time spent AFK or logged out isn't counted.
 
 ## Toggles
