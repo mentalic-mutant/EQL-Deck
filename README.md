@@ -9,7 +9,7 @@ EverQuest Legends on your Stream Deck: abilities with their cooldowns, stance an
 ## What it does to your game
 - **It only reads your log file**, the one `/log` writes. It doesn't touch the game's memory or files, and nothing about you or your game is sent over the internet. When you open a button's settings, it asks GitHub if there's a newer version, once a day at most.
 - **One press sends one key**, and only while EverQuest is the window in front. It never presses anything by itself.
-- **It doesn't guess.** Everything it shows about the game comes from lines the game wrote, or from times you set.
+- **It doesn't guess.** Everything it shows about the game comes from lines the game wrote, or from times you set. The one estimate is a charmed pet's damage to a mob with the same name.
 
 ## Which devices
 **Made for and tested on the Stream Deck + and the Corsair Galleon 100 SD.**

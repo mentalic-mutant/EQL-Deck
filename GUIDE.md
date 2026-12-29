@@ -82,5 +82,5 @@ For a new PC, also export your profile in **Stream Deck's Preferences → Profil
 
 ## What the log can't tell
 - **Spawn points:** two mobs with the same name both restart a respawn timer.
-- **A charmed pet** with a common name can't be told from other mobs of that name, so Pet DPS may be too high.
+- **Charmed pets** aren't counted unless you check **Count charmed pets** in a Pet DPS button's settings. When yours fights a mob with the same name, the log can't tell them apart, so that part is an estimate.
 - **Experience:** sometimes EverQuest gives no percent. Then XP stats show **no % in the log**.
