@@ -61,7 +61,7 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 
 ## Time
 - **Basic timer:** `20` is minutes, and `1:30` works too. Press to start or pause. The color drains as time runs out.
-- **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log. **Press** to ignore its placeholders, and again to count them. **Learning** or **Ignoring PH** shows in place of the name now and then.
+- **Respawn timer:** starts when the mob you named, or one of its placeholders, dies. Leave the time blank and it learns it from your log. **Press** to ignore its placeholders, and again to count them. **Learning** or **PH off** shows in place of the name now and then.
 - **Stopwatch:** press to start or pause.
 - **Clock:** with up to 12 alarms. Press to stop one that's ringing.
 
@@ -69,7 +69,7 @@ A **session** ends after 60 minutes of silence in the log, when you reset the **
 **Turn** to change it, **press** to mute. To switch to the next app or device, push the dial in and turn it, or on a Galleon, hold Ctrl and turn it.
 
 ## Sounds
-Sounds are off until you pick one. Abilities that are ready, timers, alarms, charm breaks, dangers, attacks while AFK and custom alerts can have one, from the plugin or a WAV, MP3 or MIDI file of your own.
+Sounds are off until you pick one. Abilities that are ready, timers, alarms, charm breaks, dangers, new AAs, attacks while AFK and custom alerts can have one, from the plugin or a WAV, MP3 or MIDI file of your own.
 
 **If you can see the button, you can hear it.** To hear it on every page, right-click it in the Stream Deck app and turn on **Pin Action**.
 
